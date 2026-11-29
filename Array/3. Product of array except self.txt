@@ -1,0 +1,4 @@
+1: Compute prefix and postfix arrays.
+
+2: Two Pass: In the ans array, initialize all values with 1, keep multiplying the appropriate prefix at each position and then in the second pass which would start from the end, keep multiplying the appropriate suffix at each position
+
