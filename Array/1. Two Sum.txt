@@ -1,0 +1,2 @@
+1. Hashing
+2. Sorting and Two pointers.
